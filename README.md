@@ -30,6 +30,9 @@ A desktop app combining a **dream & mood journal** with a **deep idle game** (Su
 - **Daily Offering** — 24h sacrifice → production burst scaling with prestige
 - Visual: orbiting dot rings, perspective bird flocks, clickable meteor showers, float text
 
+<img width="1195" height="806" alt="Screenshot_20260609_141333" src="https://github.com/user-attachments/assets/e2617dc0-8413-4367-b893-7c11d86bd3cf" /><img width="1190" height="875" alt="Screenshot_20260609_160909" src="https://github.com/user-attachments/assets/9f7c844e-f9af-4dce-a2cc-6a504feba16e" />
+
+
 ### App
 - 12 themes: Dark, Light, AMOLED, Vaporwave, Cyberpunk, Midnight, Forest, Sunset, Sakura, Nord, Ocean, Rose
 - Accent color, font, border radius, density modes
